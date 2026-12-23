@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "financial-datasets",
+  "displayName": "Financial Datasets",
+  "version": "1.0.0",
+  "description": "Research public companies with financial statements, SEC filings, KPIs, ownership, prices and macro data, with links to the source filings.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Review NVIDIA's latest earnings against its guidance and link each filing",
+    "Why did Nike's gross margin change last quarter? Quote the filing",
+    "Which companies announced a new CFO in the last 30 days?"
+  ],
+  "author": {
+    "name": "Financial Datasets",
+    "email": "support@financialdatasets.ai",
+    "url": "https://www.financialdatasets.ai"
+  },
+  "homepage": "https://docs.financialdatasets.ai/mcp-server",
+  "repository": "https://github.com/financial-datasets/antigravity-plugin",
+  "license": "MIT",
+  "keywords": ["finance", "stocks", "sec-filings", "earnings", "financial-statements", "kpis", "insider-trades", "institutional-ownership", "stock-screener", "macro"]
+}
